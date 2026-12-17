@@ -36,6 +36,6 @@
 
 ## Задание 4. Релейно-контактная схема 
 
-![screen](image.png)
+![screen](image-1.png)
 
 ![screen](/Homeworks/Homework_2/img/screen1.jpg)
